@@ -4,7 +4,6 @@ You will find some answers in other subpages.
 
 
 Thanx for visiting,
-
 Silesiacoin team.
 
 
